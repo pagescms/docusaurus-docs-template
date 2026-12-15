@@ -1,0 +1,15 @@
+media:
+  input: static/img/uploads
+  output: /img/uploads
+content:
+  - name: guides
+    label: Guides
+    type: collection
+    path: docs/guides
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: sidebar_label, type: string }
+      - { name: sidebar_position, type: number }
+      - { name: body, type: code, options: { format: markdown } }
