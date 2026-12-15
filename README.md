@@ -25,7 +25,7 @@ Open [localhost:3000](http://localhost:3000/). Pull the latest commit after savi
 - [`docs/guides/`](docs/guides/) contains the editable guides.
 - [`static/img/uploads/`](static/img/uploads/) stores images. Use the media library to upload a file and insert its public URL in the Markdown body.
 
-The sidebar lists the guides automatically. Set **Sidebar label** and **Sidebar position** to control the navigation. Keep admonitions and component markup in the Markdown source. Change `url` in `docusaurus.config.js` before deployment.
+The homepage and sidebar list the guides automatically. Add or remove a guide and both lists update on the next build. Set **Sidebar label** and **Sidebar position** to control the navigation. Keep admonitions and component markup in the Markdown source. Change `url` in `docusaurus.config.js` before deployment.
 
 ## Build and deploy
 
